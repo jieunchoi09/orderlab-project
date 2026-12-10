@@ -1,6 +1,6 @@
 # OrderLab — Python CI/CD 실습
 
-가격·수량 계산부터 CSV 매출 집계, FastAPI 주문 API, GitHub Pages 정적 보고서 배포까지 구현한 과제 프로젝트입니다.
+가격·수량 계산부터 CSV 매출 집계, FastAPI 주문 API, GitHub Pages 정적 보고서 배포까지 구현
 
 ## 포함된 단계
 

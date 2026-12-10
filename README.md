@@ -14,7 +14,7 @@
 
 ```powershell
 python -m venv .venv
-.venv\\Scripts\\Activate.ps1
+.venv\Scripts\Activate.ps1
 python -m pip install -r requirements-dev.txt
 ruff check .
 ruff format --check .
@@ -50,3 +50,6 @@ generate_report.py
 requirements-dev.txt
 pyproject.toml
 ```
+
+
+<!-- CI workflow retrigger: fresh Pages artifact for deployment. -->
